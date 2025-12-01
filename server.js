@@ -1,0 +1,14 @@
+// server.js
+const http = require("http");
+
+const PORT = 3000;
+
+const server = http.createServer((req, res) => {
+  // On peut inspecter req.url pour router si besoin
+  res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
+  res.end("<h1>Hello Node !!!!</h1>\n");
+});
+
+server.listen(PORT, () => {
+  console.log(`Serveur en cours d'exécution sur http://localhost:${PORT}`);
+});

@@ -1,0 +1,22 @@
+{
+  "name": "node-exos",
+  "version": "1.0.0",
+  "description": "Exercices Node.js",
+  "main": "index.js",
+  "scripts": {
+    "hello": "node hello-world.js",
+    "server": "node server.js",
+    "create-file": "node create-file.js",
+    "read-file": "node read-file.js",
+    "gen-pw": "node password-generator.js",
+    "send-email": "node email-sender.js"
+  },
+  "dependencies": {
+    "dotenv": "^x.x.x",
+    "generate-password": "^x.x.x",
+    "nodemailer": "^x.x.x"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
